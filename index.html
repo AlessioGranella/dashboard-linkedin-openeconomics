@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard LinkedIn · OpenEconomics — proposte</title>
+<style>
+  :root{--bluette:#4400B3;--bluette900:#270065;--lime:#B9FF69;--gray:#E7E7E7;}
+  *{box-sizing:border-box;margin:0;}
+  body{font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;font-weight:300;color:#fff;
+    min-height:100vh;background:var(--bluette900);
+    background-image:radial-gradient(1200px 600px at 80% -10%, #5902EE55, transparent),radial-gradient(900px 500px at -10% 110%, #4400B355, transparent);
+    display:flex;align-items:center;justify-content:center;padding:40px 24px;}
+  .wrap{max-width:920px;width:100%;}
+  .kick{display:inline-block;background:var(--lime);color:#000;font-family:ui-monospace,Menlo,monospace;
+    font-size:12px;letter-spacing:.04em;text-transform:uppercase;padding:8px 12px;font-weight:600;}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:400;font-size:clamp(34px,5vw,56px);line-height:1.05;margin:18px 0 10px;letter-spacing:-.01em;}
+  .lead{font-size:18px;line-height:1.5;color:rgba(255,255,255,.85);max-width:60ch;margin-bottom:36px;}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;}
+  @media(max-width:640px){.grid{grid-template-columns:1fr;}}
+  a.card{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:#fff;
+    background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.18);padding:26px;
+    transition:background .18s,border-color .18s,transform .18s;}
+  a.card:hover{background:rgba(255,255,255,.11);border-color:var(--lime);transform:translateY(-2px);}
+  .num{font-family:ui-monospace,Menlo,monospace;font-size:12px;color:var(--lime);letter-spacing:.04em;text-transform:uppercase;}
+  .card h2{font-family:Georgia,serif;font-weight:400;font-size:26px;}
+  .card p{font-size:15px;color:rgba(255,255,255,.8);line-height:1.45;}
+  .go{margin-top:auto;font-family:ui-monospace,Menlo,monospace;font-size:13px;color:#fff;display:inline-flex;align-items:center;gap:8px;}
+  .go span{display:inline-flex;width:34px;height:22px;background:var(--lime);color:#000;align-items:center;justify-content:center;}
+  .foot{margin-top:34px;font-size:13px;color:rgba(255,255,255,.55);}
+  .foot a{color:rgba(255,255,255,.8);}
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="kick">OpenEconomics · Analytics</span>
+    <h1>Dashboard LinkedIn — due proposte</h1>
+    <p class="lead">Stesso strumento, stessa logica e stessi dati: cambia solo la navigazione. Aprine una per esplorare viste settimanale, mensile e storico.</p>
+    <div class="grid">
+      <a class="card" href="nav-orizzontale.html">
+        <span class="num">Proposta 1</span>
+        <h2>Navigazione orizzontale</h2>
+        <p>Barra sticky in alto con le tre viste. Contenuto centrato, larghezza 1440.</p>
+        <span class="go"><span>&rarr;</span> Apri</span>
+      </a>
+      <a class="card" href="nav-verticale.html">
+        <span class="num">Proposta 2</span>
+        <h2>Navigazione verticale</h2>
+        <p>Sidebar a sinistra (app-shell). Hero, dati e footer a piena larghezza.</p>
+        <span class="go"><span>&rarr;</span> Apri</span>
+      </a>
+    </div>
+    <p class="foot">File HTML autosufficienti · <a href="https://www.openeconomics.eu">openeconomics.eu</a></p>
+  </div>
+</body>
+</html>
